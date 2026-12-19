@@ -77,8 +77,8 @@ var q=new URLSearchParams(location.search);
 f.addEventListener('submit',function(e){e.preventDefault();
 if(f._honey.value)return;var b=f.querySelector('button');b.disabled=true;b.textContent='Sending...';
 var d={};new FormData(f).forEach(function(v,k){if(k!=='_honey')d[k]=v});
-d.utm=q.get('utm_source')||'';d.page=location.pathname;d._subject='New paver lead: '+(d.town||'')+' - '+(d.project||'');d._template='table';
-fetch('https://formsubmit.co/ajax/hello@getard352.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
+d.utm=q.get('utm_source')||'';d.page=location.pathname;d.site='leesburgpaverpros';d._subject='New paver lead: '+(d.town||'')+' - '+(d.project||'');d._template='table';
+fetch('https://wahnish-way--rrleads.us-east.modal.run/lead',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
 .then(function(r){return r.json()}).then(function(j){if(String(j.success)!=='true')throw new Error('rejected');location.href='/leesburgpaverpros/thank-you/'}).catch(function(){b.disabled=false;b.textContent='Try again';var o=document.getElementById('ok');o.style.display='block';o.style.background='#fdecea';o.textContent='Sorry, that did not go through. Please try again in a few minutes.'});
 });})();
 </script></body></html>
